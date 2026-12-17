@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://studnarstvi-aquazone.cz/</loc>
-  </url>
+<url><loc>https://studnarstvi-aquazone.cz/</loc><lastmod>2026-12-17</lastmod><priority>1.0</priority></url>
+<url><loc>https://studnarstvi-aquazone.cz/cenik</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
+<url><loc>https://studnarstvi-aquazone.cz/cisteni-studni-ceske-budejovice</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
+<url><loc>https://studnarstvi-aquazone.cz/oblast-pusobeni</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
+<url><loc>https://studnarstvi-aquazone.cz/dalsi-sluzby</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
+<url><loc>https://studnarstvi-aquazone.cz/cisteni-kopanych-studni</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
+<url><loc>https://studnarstvi-aquazone.cz/cisteni-vrtanych-studni</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
+<url><loc>https://studnarstvi-aquazone.cz/prohlubovani-studni</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
+<url><loc>https://studnarstvi-aquazone.cz/dezinfekce-studni</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
+<url><loc>https://studnarstvi-aquazone.cz/dezinfekce-studny-ozonem</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
+<url><loc>https://studnarstvi-aquazone.cz/rozbor-a-uprava-vody</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
+<url><loc>https://studnarstvi-aquazone.cz/rekonstrukce-zahlavi-studny</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
 </urlset>
