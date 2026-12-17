@@ -1,4 +1,4 @@
-:root{--navy:#0d1b2e;--blue:#2563eb;--blue2:#1d4ed8;--lb:#60a5fa;--ink:#0f172a;--muted:#64748b;--bg:#f8fafc;--line:#e2e8f0;--r:14px}
+:root{--navy:#0d1b2e;--blue:#2563eb;--blue2:#1d4ed8;--lb:#60a5fa;--ink:#0f172a;--muted:#64748b;--bg:#e9eff7;--line:#cbd6e4;--r:14px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);line-height:1.6;background:#fff;-webkit-text-size-adjust:100%}
@@ -146,3 +146,18 @@ body{padding-bottom:62px}
 .cg{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px 20px}
 .cg.calc{background:#fff}.pg-h+.sec .prose{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px}
 .tz{box-shadow:0 4px 14px rgba(15,23,42,.05)}
+
+/* vyraznejsi karty */
+.tz,.rv,.ok,.side,.cg,.faq details{border:1px solid #c3d0e1;box-shadow:0 6px 18px rgba(13,27,46,.09)}
+.tz{border-left:4px solid var(--blue)}
+.sc{box-shadow:0 6px 18px rgba(13,27,46,.09);border-color:#c3d0e1}
+.dark .sc,.dark .rv{box-shadow:none;border-color:rgba(255,255,255,.16)}
+.dark .sc{border-left:3px solid var(--lb)}
+.cr{border-bottom-color:#d5deea}
+.chips a{border-color:#c3d0e1;box-shadow:0 3px 10px rgba(13,27,46,.07)}
+.form{border-color:#c3d0e1}.form input,.form textarea{border-color:#b6c4d8}
+
+/* karty sluzeb: tmave modre na bilem pozadi */
+.sc{background:linear-gradient(160deg,#0f2342,#163663);border:1px solid #1d4a8a;border-left:3px solid var(--lb);color:#fff;box-shadow:0 8px 22px rgba(13,27,46,.25)}
+.sc:hover{background:linear-gradient(160deg,#12294d,#1b407a);border-color:var(--lb);box-shadow:0 12px 30px rgba(37,99,235,.3)}
+.sc p{color:#a8b7cc}.sc-h,.sc-m{color:var(--lb)}.sc-p{background:rgba(96,165,250,.18);color:#bfdbfe}
