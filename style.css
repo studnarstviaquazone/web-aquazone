@@ -161,3 +161,27 @@ body{padding-bottom:62px}
 .sc{background:linear-gradient(160deg,#0f2342,#163663);border:1px solid #1d4a8a;border-left:3px solid var(--lb);color:#fff;box-shadow:0 8px 22px rgba(13,27,46,.25)}
 .sc:hover{background:linear-gradient(160deg,#12294d,#1b407a);border-color:var(--lb);box-shadow:0 12px 30px rgba(37,99,235,.3)}
 .sc p{color:#a8b7cc}.sc-h,.sc-m{color:var(--lb)}.sc-p{background:rgba(96,165,250,.18);color:#bfdbfe}
+
+/* hero: foto vpravo plynule do tmave modre */
+.hero{position:relative;overflow:hidden;padding:64px 0 70px;min-height:520px;display:flex;align-items:center;background:#0a1626}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.hero-g{display:block!important}.hero-g>div:first-child{max-width:560px}
+.hero-i{position:absolute!important;top:0;right:0;bottom:0;width:62%;max-width:none!important;z-index:1;order:0!important}
+.hero-i img{width:100%;height:100%;aspect-ratio:auto!important;object-fit:cover;border-radius:0!important;box-shadow:none!important}
+.hero-i::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0a1626 0%,rgba(10,22,38,.88) 22%,rgba(10,22,38,.35) 55%,rgba(10,22,38,.05) 100%)}
+.hero h1{font-size:clamp(32px,5.5vw,56px)}
+@media(max-width:900px){
+.hero{min-height:0;padding:44px 0 56px;align-items:flex-start}
+.hero-i{width:100%}
+.hero-i::after{background:linear-gradient(180deg,rgba(10,22,38,.95) 0%,rgba(10,22,38,.82) 55%,rgba(10,22,38,.55) 100%)}
+.hero-i img{object-position:center bottom}
+}
+.hero .wrap{position:static!important;z-index:auto!important}
+.hero-g>div:first-child{position:relative;z-index:2}
+.hero>.wrap.hero-g{max-width:1140px;margin:0 auto;padding:0 20px}
+@media(max-width:900px){
+.hero{padding:40px 0 300px}
+.hero-i{top:auto!important;height:340px;width:100%}
+.hero-i::after{background:linear-gradient(180deg,#0a1626 0%,rgba(10,22,38,.75) 35%,rgba(10,22,38,.1) 100%)}
+.hero-i img{object-position:center}
+}
